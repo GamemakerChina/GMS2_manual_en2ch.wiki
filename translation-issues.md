@@ -41,6 +41,8 @@ GMS文档本地翻译
 
 - 保存：  (ctrl+s) 会自动同步，第一次会提醒你输入用户名和密码，输入github的登录帐号和密码就可以了。
 
+- **注意：如果你的 Github 账户开启了两步验证，可以在[这里](https://github.com/settings/tokens)找到 Personal access token，点击 Generate new token 输入账户密码后随便取个名字，然后在 Select scopes 中勾选 repo，可以得到已经生成的 token，将 Github 提供的 token 输入到 OmegaT 提示的密码中即可（用户名还是你的用户名）。请妥善保管 token，忘记了需重新生成**
+
 ![在这里输入图片描述][12]
 
 - 设置机器翻译：选项 - 机器翻译 - 选择对应的机器翻译，默认的是自己的人工翻译，可以多选其它的。
