@@ -9,7 +9,9 @@
 149、150行 
 .&lt;br&gt;&lt;/b&gt;
 &lt;br&gt;&lt;/li&gt;
+
 --&gt;
+
 &lt;/b&gt;.&lt;br&gt;
 &lt;br&gt;&lt;/li&gt;
 
@@ -18,7 +20,9 @@
 &lt;li&gt;&lt;b&gt;Border Size
 
 &lt;br&gt;&lt;/b&gt;
+
 --&gt;
+
 &lt;li&gt;&lt;b&gt;Border Size&lt;/b&gt;
 
 &lt;br&gt;
