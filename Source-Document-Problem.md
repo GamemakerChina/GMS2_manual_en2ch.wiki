@@ -7,18 +7,18 @@
 ### 2_interface\3_settings\textures.html
 
 149、150行 
-.<br></b>
-<br></li>
--->
-</b>.<br>
-<br></li>
+.&lt;br&gt;&lt;/b&gt;
+&lt;br&gt;&lt;/li&gt;
+--&gt;
+&lt;/b&gt;.&lt;br&gt;
+&lt;br&gt;&lt;/li&gt;
 
 152、167行
 
-<li><b>Border Size
+&lt;li&gt;&lt;b&gt;Border Size
 
-<br></b>
--->
-<li><b>Border Size</b>
+&lt;br&gt;&lt;/b&gt;
+--&gt;
+&lt;li&gt;&lt;b&gt;Border Size&lt;/b&gt;
 
-<br>
+&lt;br&gt;
